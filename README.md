@@ -1,6 +1,6 @@
 # ar-localization — Arabic game localization patch skill
 
-> A combined edition that covers all 14 languages, with any of them as the source or the target, is at [game-localization-skill](https://github.com/higesho/game-localization-skill). Overview of all editions: https://higesho.github.io/ja/skills/
+> A combined edition that covers all 15 languages, with any of them as the source or the target, is at [game-localization-skill](https://github.com/higesho/game-localization-skill). Overview of all editions: https://higesho.github.io/ja/skills/
 
 A guide for building Arabic (Modern Standard Arabic) translation patches for PC games, mostly from English, written as a Claude skill (`SKILL.md` plus reference files).
 

@@ -5,7 +5,7 @@ description: Build, test and release Arabic (Modern Standard Arabic) translation
 
 # Arabic Game Localization Patch Skill
 
-Procedures, decisions and pitfalls for turning a PC game into Arabic with a patch. This is the single-target edition of the combined skill at https://github.com/higesho/game-localization-skill (14 languages, any to any); it holds the same core files, the English source notes and the Arabic target guide.
+Procedures, decisions and pitfalls for turning a PC game into Arabic with a patch. This is the single-target edition of the combined skill at https://github.com/higesho/game-localization-skill (15 languages, any to any); it holds the same core files, the English source notes and the Arabic target guide.
 
 - **core** (`references/core/`): engine-level work that does not depend on the languages: finding text, injecting it, encodings and fonts as a method (section 11: right-to-left scripts and contextual shaping), the translation pipeline, review, testing, release.
 - **source notes** (`references/source/en.md`): English as the source: what it does not mark (gender of "you", number of "you", formality) and how translators misread it. For other source languages, use the combined edition.
