@@ -4,7 +4,7 @@
 
 A guide for building Arabic (Modern Standard Arabic) translation patches for PC games, mostly from English, written as a Claude skill (`SKILL.md` plus reference files).
 
-It comes from [jp-localization-skill](https://github.com/higesho/jp-localization-skill), which collects the techniques, decisions and pitfalls from localizing about 100 English PC games into Japanese, from DOS/DOSBox titles to native Windows games and newer engines (Unity, Unreal, Infinity Engine EE, Electron and others). The engine-level parts (finding text, injection, test harnesses, release checks) carry over directly. The Arabic parts were written for this edition:
+It comes from [jp-localization-skill](https://github.com/higesho/jp-localization-skill), which collects the techniques, decisions and pitfalls from localizing about 250 English PC games into Japanese, from DOS/DOSBox titles to native Windows games and newer engines (Unity, Unreal, Infinity Engine EE, Electron and others). The engine-level parts (finding text, injection, test harnesses, release checks) carry over directly. The Arabic parts were written for this edition:
 
 - **Script:** contextual shaping and lam-alef ligatures, and pre-shaped presentation forms for engines that draw glyph by glyph.
 - **Layout:** wrapping in logical order before reversing each line, digits and Latin names inside right-to-left text, right alignment and mirroring.

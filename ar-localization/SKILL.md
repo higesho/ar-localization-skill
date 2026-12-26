@@ -11,7 +11,7 @@ Procedures, decisions and pitfalls for turning a PC game into Arabic with a patc
 - **source notes** (`references/source/en.md`): English as the source: what it does not mark (gender of "you", number of "you", formality) and how translators misread it. For other source languages, use the combined edition.
 - **target guide** (`references/target/ar/guide.md` + `notes.md`): what Arabic needs: character set and shaping, fonts, right-to-left layout, MSA register and the gender and number of "you", six plural categories and number agreement, terms, fictional faiths, lints, drawn-text checks, release items.
 
-The cases cited in parentheses (game titles) come from patches that translated about 100 English PC games into Japanese. The engine lessons carry over; the Arabic lessons are in target/ar, with their sources in notes.md.
+The cases cited in parentheses (game titles) come from patches that translated about 250 English PC games into Japanese. The engine lessons carry over; the Arabic lessons are in target/ar, with their sources in notes.md.
 
 ## Step 0: languages
 1. The **source** is the language of the text you will extract (usually English); the **target** is Modern Standard Arabic. Decide the digit set (Western 0-9 by default) and the button style once per title (target guide, sections 1 and 5).
@@ -91,6 +91,7 @@ Read only what the current stage needs.
 For a series, share the term sheet across titles.
 
 ### 5. Testing
+- **Acceptance evidence**: 0 untranslated strings, 0 format-check errors, 0 mismatches between the drawn-text log and the translation, 100% of the lines read in the bilingual review, and source/target pictures of the main screens side by side. For anything left over, write the count and the reason.
 - Build the test version with a unique window title, input via shared memory, and a drawn-text log (drawn.txt).
 - Capture the screen from the back buffer or the SDL surface.
 - Read drawn text at full size and compare it with the translation (target guide, section 9).
